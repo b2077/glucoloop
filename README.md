@@ -93,3 +93,7 @@ GlucoLoop **recommends**, the patient **approves**. No closed-loop actuation.
 Device mistrust (drift/dropout/occlusion) maps to `alarm_only`, never to dosing.
 All guidance is labeled "not medical advice" in the UI.
 # glucoloop
+
+## Notes
+
+Task handed off from Notion via Grok Bot on 1 Dec 2026.
